@@ -3,6 +3,8 @@ Docker 를 이용한 Jekins 설치
 **1. 설치**
 
 **2. 명령어**
+
+**3. 이슈**
 - - -
 
 1.1 docker pull jenkins
@@ -10,7 +12,7 @@ Docker 를 이용한 Jekins 설치
 1.2 docker images
 * image 확인 명령어
 
-1.3 docker run -d -p 8080:8080 -p 50000:50000 --name jenkins -u root jenkins/jenkins
+1.3 docker run -d -p 8080:8080 -p 50000:50000 --name jenkins -u root jenkins
 
 1.4 docker ps
 * 실행여부
@@ -27,7 +29,20 @@ Docker 를 이용한 Jekins 설치
 
 
 2.1 container 종료
-* docker stop [container_id]
+* docker stop [container_name]
 
 2.2 container 삭제
-* docker rm [container_id]
+* docker rm [container_name]
+
+2.3 container 삭제
+* docker start [container_name]
+
+2.4 vi 설치
+* apt-get update
+* apt-get install vim
+
+2.5 container 나오기
+* ctrl + p
+
+3.1 보안정책으로 offline 모드일때
+* /var/jenkins_home/hudson.model.UpdateCenter.xml http 로 변경
