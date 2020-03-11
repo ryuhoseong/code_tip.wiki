@@ -34,14 +34,17 @@ Docker 를 이용한 Jekins 설치
 2.2 container 삭제
 * docker rm [container_name]
 
-2.3 container 삭제
+2.3 container 실행
 * docker start [container_name]
 
-2.4 vi 설치
+2.4 docker image 삭제
+* docker rmi [container_name]
+
+2.5 vi 설치
 * apt-get update
 * apt-get install vim
 
-2.5 container 나오기
+2.6 container 나오기
 * ctrl + p
 
 3.1 보안정책으로 offline 모드일때
