@@ -11,22 +11,22 @@ Docker 를 이용한 Jekins 설치
 
 1.1 docker pull jenkins/jenkins
 
-1.2 docker images
-* image 확인 명령어
+1.2 image 확인 명령어
+* docker images
 
-1.3 docker run -d -p 8080:8080 -p 50000:50000 --name jenkins/jenkins -u root jenkins
+1.3 docker run -u root -p 8080:8080 -p 50000:50000 jenkins/jenkins
 
-1.4 docker ps
-* 실행여부
+1.4 실행여부
+* docker ps
 * docker ps -a
 
 1.5 http://localhost:8080
 
-1.6 docker exec -it jenkins bash
-* container 접속
+1.6 container 접속
+* docker exec -it [container id] bash
 
-1.7 cat /var/jenkins_home/secrets/initialAdminPassword
-* password 확인
+1.7 password 확인
+* cat /var/jenkins_home/secrets/initialAdminPassword
 
 
 
