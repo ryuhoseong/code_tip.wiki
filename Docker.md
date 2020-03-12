@@ -25,7 +25,10 @@ Docker 를 이용한 Jekins 설치
 1.6 container 접속
 * docker exec -it [container id] bash
 
-1.7 password 확인
+1.7 jenkins 접속
+* localhost:8080
+
+1.8 password 확인
 * cat /var/jenkins_home/secrets/initialAdminPassword
 
 
@@ -54,6 +57,7 @@ Docker 를 이용한 Jekins 설치
 
 3.1 보안정책으로 offline 모드일때
 * /var/jenkins_home/hudson.model.UpdateCenter.xml http 로 변경
+* docker container 재시작해야 반영
 
 4.1 kitematic
 * https://github.com/docker/kitematic/releases
