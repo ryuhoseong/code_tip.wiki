@@ -5,14 +5,16 @@ Docker 를 이용한 Jekins 설치
 **2. 명령어**
 
 **3. 이슈**
+
+**4. sw**
 - - -
 
-1.1 docker pull jenkins
+1.1 docker pull jenkins/jenkins
 
 1.2 docker images
 * image 확인 명령어
 
-1.3 docker run -d -p 8080:8080 -p 50000:50000 --name jenkins -u root jenkins
+1.3 docker run -d -p 8080:8080 -p 50000:50000 --name jenkins/jenkins -u root jenkins
 
 1.4 docker ps
 * 실행여부
@@ -47,5 +49,11 @@ Docker 를 이용한 Jekins 설치
 2.6 container 나오기
 * exit
 
+2.7 정지된 모든 iamges 삭제
+* docker rm $(docker ps -a -q)
+
 3.1 보안정책으로 offline 모드일때
 * /var/jenkins_home/hudson.model.UpdateCenter.xml http 로 변경
+
+4.1 kitematic
+* https://github.com/docker/kitematic/releases
