@@ -45,7 +45,7 @@ Docker 를 이용한 Jekins 설치
 * apt-get install vim
 
 2.6 container 나오기
-* ctrl + p
+* exit
 
 3.1 보안정책으로 offline 모드일때
 * /var/jenkins_home/hudson.model.UpdateCenter.xml http 로 변경
