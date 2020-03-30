@@ -43,7 +43,7 @@ Docker 를 이용한 Jekins 설치
 * cp docker/* /usr/bin
 
 1-1.4 실행
-* docker &
+* dockerd
 
 
 2.1 container 종료
