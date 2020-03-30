@@ -2,6 +2,8 @@ Docker 를 이용한 Jekins 설치
 ==============
 **1. 설치**
 
+**1-1. offline 설치**
+
 **2. 명령어**
 
 **3. 이슈**
@@ -31,6 +33,17 @@ Docker 를 이용한 Jekins 설치
 1.8 password 확인
 * cat /var/jenkins_home/secrets/initialAdminPassword
 
+1-1.1 download
+* https://download.docker.com/linux/static/stable
+
+1-1.2 압축해제
+* tar xvfz
+
+1-1.3 이동
+* cp docker/* /usr/bin
+
+1-1.4 실행
+* docker &
 
 
 2.1 container 종료
