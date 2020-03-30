@@ -68,6 +68,14 @@ Docker 를 이용한 Jekins 설치
 2.7 정지된 모든 iamges 삭제
 * docker rm $(docker ps -a -q)
 
+2.8 docker export images
+* docker save [OPTIONS] IMAGE [IMAGE...]
+* ex) docker save -o jenkins jenkins/jenkins
+
+2.9 docker import images
+* docker load [OPTIONS]
+* ex) docker load -i jenkins/jenkins
+
 3.1 보안정책으로 offline 모드일때
 * /var/jenkins_home/hudson.model.UpdateCenter.xml http 로 변경
 * docker container 재시작해야 반영
