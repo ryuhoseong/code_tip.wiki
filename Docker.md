@@ -28,7 +28,7 @@ Docker 를 이용한 Jekins 설치
 * docker exec -it [container id] bash
 
 1.7 jenkins 접속
-* localhost:8080
+* localhost:18080
 
 1.8 password 확인
 * cat /var/jenkins_home/secrets/initialAdminPassword
