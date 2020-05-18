@@ -20,8 +20,14 @@ spring.jackson.property-naming-strategy=SNAKE_CASE 추가.
 
 &nbsp;&nbsp;&nbsp;&nbsp;`verify(test 객체).메서드명(argumentCaptor.capture());  `  
 
-&nbsp;&nbsp;&nbsp;&nbsp;`argumentCaptor.getValue()`  
+&nbsp;&nbsp;&nbsp;&nbsp;`argumentCaptor.getValue()`
 
+1.5 Test 마다 초기화를 원할 경우
+* Class 에 @DirtiesContext(classMode = DirtiesContext.ClassMode.AFTER_EACH_TEST_METHOD) 추가
+
+1.6 Test 에 순번을 지정하고 싶을 때
+* Class 에 @TestMethodOrder(MethodOrderer.OrderAnnotation.class) 추가
+* Test 에 @Order([번호])
 
 2.1 gradle multimodule
 * implementation project(":[module_name]") 할시 해당 module_name의 dependencies를 사용하기 위해서는
