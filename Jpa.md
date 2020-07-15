@@ -1,0 +1,2 @@
+- oneToMany property 는 생성자 에서 제외
+  -  
