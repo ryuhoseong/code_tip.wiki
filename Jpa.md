@@ -1,2 +1,2 @@
 - oneToMany property 는 생성자 에서 제외
-  -  
+  - 생성자가 아닌 method를 통한 주입
