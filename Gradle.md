@@ -6,13 +6,16 @@
 <pre>
 <code>
  subprojects {
+
    apply plugin: 'java'
+
    sourceSets*.java.srcDirs*.each {
      if (!it.exists()) it.mkdirs()
    }
    sourceSets*.resources.srcDirs*.each {
      if (!it.exists()) it.mkdirs()
    }
+   
  }
 </code>
 </pre>
