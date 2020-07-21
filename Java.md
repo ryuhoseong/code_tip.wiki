@@ -1,0 +1,1 @@
+- package 명에 예약어 포함시 intellij 에서 package 인식 안됨
