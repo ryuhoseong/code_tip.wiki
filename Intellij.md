@@ -1,2 +1,3 @@
 - ctrl + alt + v: 변수 추출
 - ctrl + shift + `: git branches
+- alt + 1: project 창 이동
