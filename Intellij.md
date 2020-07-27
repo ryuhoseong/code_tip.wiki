@@ -2,3 +2,4 @@
 - ctrl + shift + `: git branches
 - alt + 1: project 창 이동
 - ctrl + f10: run
+- alt + mouse left button drag: multi select line
