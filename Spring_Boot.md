@@ -1,0 +1,4 @@
+- gradle multi module import 시 import 한 module의 dependency 는 상속되지 않음
+- DateTimeFormatter
+  - YYYY: 해당이 속한 주 기준. 예를 들어 12월 29일은 12월의 마지막 주이나 2020년의 첫주로 계산해서 반환
+  - yyyy: 달력의 년도
