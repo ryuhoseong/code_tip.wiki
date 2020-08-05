@@ -2,7 +2,7 @@
 
 * [[Spring Boot]]
 
-**[[Gradle]]**
+* [[Gradle]]
 
-**[[Spring_Boot-Jpa]]**
+* [[Spring_Boot-Jpa]]
 - - -
