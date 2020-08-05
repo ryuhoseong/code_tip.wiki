@@ -1,8 +1,8 @@
-목록
-==============
-**1. [Spring Boot](https://github.com/ryuhoseong/code_tip/wiki/Spring_Boot)**
+## 목록
 
-**2. [Gradle](https://github.com/ryuhoseong/code_tip/wiki/Gradle)**
+* [[Spring Boot]]
 
-**3. [Spring_Boot-Jpa](https://github.com/ryuhoseong/code_tip/wiki/Spring_Boot-Jpa)**
+**[[Gradle]]**
+
+**[[Spring_Boot-Jpa]]**
 - - -
