@@ -7,3 +7,6 @@
   - ApplicationListener
   - PostConstruct
   - InitializingBean
+
+- spring data jdbc & spring boot jpa
+  - https://homoefficio.github.io/2020/01/25/Spring-Data%EC%97%90%EC%84%9C-Batch-Insert-%EC%B5%9C%EC%A0%81%ED%99%94/
