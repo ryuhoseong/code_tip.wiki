@@ -1,5 +1,6 @@
 - ctrl + alt + v: 변수 추출
-- ctrl + shift + `: git branches
+- ctrl + shift + \`: git branches
 - alt + 1: project 창 이동
 - ctrl + f10: run
 - alt + mouse left button drag: multi select line
+- ctrl + shift + N: 파일찾기
