@@ -3,4 +3,5 @@
 - alt + 1: project 창 이동
 - ctrl + f10: run
 - alt + mouse left button drag: multi select line
-- ctrl + shift + N: 파일찾기
+- ctrl + shift + n: 파일찾기
+- ctrl + alt + b: implements 한 class 찾기
