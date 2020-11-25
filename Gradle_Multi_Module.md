@@ -3,7 +3,7 @@
 - setting.gradle 에 *include '[module명]'* 추가
 - build.gralde
 
-​```
+```
 plugins {
     id 'java'
 }
@@ -34,6 +34,7 @@ subprojects {
 
 dependencies {
 }
+
 ​```
 
 - java/gradle junit 5
