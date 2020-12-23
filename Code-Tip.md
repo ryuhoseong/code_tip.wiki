@@ -12,7 +12,7 @@ spring.jackson.property-naming-strategy=SNAKE_CASE 추가.
 * 실 db 테스트를 원할 경우<br>
 @DataJpaTest<br>
 @AutoConfigureTestDatabase(replace= AutoConfigureTestDatabase.Replace.NONE)<br>
-@Transactional(propagation = Propagation.NOT_SUPPORTED)<br>
+@Rollback(false)
 
 1.3 test 시 parameter만 다른 동일 method를 호출할때
 * given().willReturn(첫번째결과, 두번째결과)
