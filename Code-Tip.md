@@ -9,7 +9,10 @@ Springboot
 spring.jackson.property-naming-strategy=SNAKE_CASE 추가.
 
 1.2 repository test
-* 실 db 테스트를 원할 경우 @AutoConfigureTestDatabase(replace= AutoConfigureTestDatabase.Replace.NONE)
+* 실 db 테스트를 원할 경우
+@DataJpaTest
+@AutoConfigureTestDatabase(replace= AutoConfigureTestDatabase.Replace.NONE)
+@Transactional(propagation = Propagation.NOT_SUPPORTED)
 
 1.3 test 시 parameter만 다른 동일 method를 호출할때
 * given().willReturn(첫번째결과, 두번째결과)
