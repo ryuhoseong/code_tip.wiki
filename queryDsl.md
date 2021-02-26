@@ -44,3 +44,46 @@ compileQuerydsl{
     options.annotationProcessorPath = configurations.querydsl
 }
 ```
+
+
+gradle 6 이상
+https://lteawoo.tistory.com/25
+
+root build.gradle 에 추가
+/* Querydsl 프로젝트 리스트 */
+def querydslProjects = [
+        project(":"),
+        project(":")
+]
+
+configure(querydslProjects) {
+
+    apply plugin: "io.spring.dependency-management"
+
+    dependencies {
+        compile "com.querydsl:querydsl-jpa"
+        compile "com.querydsl:querydsl-core"
+        annotationProcessor "com.querydsl:querydsl-apt:${dependencyManagement.importedProperties['querydsl.version']}:jpa" // querydsl JPAAnnotationProcessor 사용 지정
+        annotationProcessor "jakarta.persistence:jakarta.persistence-api:2.2.3"
+        annotationProcessor "jakarta.annotation:jakarta.annotation-api:1.3.5"
+    }
+
+    // querydsl 적용
+    def generated = "$buildDir/main/generated"
+
+    /* 클래스 파일을 해당 폴더에 생성 하도록 경로 설정 */
+    sourceSets {
+        main.java.srcDirs += [ generated ]
+    }
+
+    tasks.withType(JavaCompile) {
+        options.annotationProcessorGeneratedSourcesDirectory = file(generated)
+    }
+
+    clean.doLast {
+        file(generated).deleteDir()
+    }
+}
+
+module project 에 추가
+implementation 'com.querydsl:querydsl-jpa'
