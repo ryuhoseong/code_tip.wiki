@@ -4,3 +4,8 @@
 - DateTimeFormatter
   - YYYY: 해당이 속한 주 기준. 예를 들어 12월 29일은 12월의 마지막 주이나 2020년의 첫주로 계산해서 반환
   - yyyy: 달력의 년도
+
+- file download 구현시 한글 깨짐 현상   
+`HttpHeaders headers = new HttpHeaders();`   
+`ContentDisposition contentDisposition = ContentDisposition.builder("attachment").filename(file.getName(), StandardCharsets.UTF_8).build();`   
+`headers.set(HttpHeaders.CONTENT_DISPOSITION, contentDisposition.toString());`   
