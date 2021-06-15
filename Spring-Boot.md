@@ -17,3 +17,4 @@
 - custom exception 처리
   - controller advice
   - exceptionhandler
+  - 기본 exception 처리 BasicErrorController
