@@ -13,3 +13,7 @@
 
 - BindingResult 가 작동되지 않을때
   - BindingResult parameter 위치 확인
+
+- custom exception 처리
+  - controller advice
+  - exceptionhandler
