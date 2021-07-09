@@ -1,3 +1,5 @@
+* [[Exception]]
+
 - package 명에 예약어 포함시 intellij 에서 package 인식 불가
   - ex) io.exam.public 인식불가, io.exam.public-sample 인식불가
 
